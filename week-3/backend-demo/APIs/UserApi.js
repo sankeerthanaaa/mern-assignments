@@ -3,7 +3,7 @@ export const userApp=exp.Router()
 import { UserModel } from '../models/UserModel.js';
 import { hash,compare } from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { verifyToken } from '../middlewares/verifyToken.js'
+import { verifyToken } from '../backend-demo/middlewares/verifyToken.js'
 
 userApp.post("/",async(req,res)=>{
     let newUser = req.body;
