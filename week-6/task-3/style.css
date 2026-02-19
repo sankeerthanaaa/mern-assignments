@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Funnel Display", sans-serif;
+}
+nav img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+nav h1,
+nav button{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    text-align: center;
+    flex-wrap: wrap;
+}
+nav h1{
+    top: 40%;
+    width: 60%;
+    font-size:3rem;
+}
+nav button{
+    top: 75%;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+    color:rgb(49, 44, 39);
+    background-color: bisque;
+}
+main{
+    display:flex;
+    padding: 50px;
+    background-color:antiquewhite;
+font-family: "Funnel Display", sans-serif;
+justify-content: space-between;
+    flex-wrap: wrap;
+}
+.child{
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+}
+.child h1{
+    padding-bottom: 20px;
+    color: brown;
+    font-size: 2rem;
+}
+main img{
+    border-radius: 10px;
+    
+}
+footer{
+    padding:50px;
+    color: brown;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Funnel Display", sans-serif;
+}
+.parent{
+    width: 600px;
+    height: 400px;
+    
+    
+    border:none;
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows:1fr 1fr; 
+    gap:10px;
+}
+.child1{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(250, 249, 229);
+}
+.child2{
+    grid-column: 2/3;
+    grid-row: 1/2;
+    text-align: center;
+    padding: 10px;
+    background-color: #dcfffb;
+}
+.child3{
+    grid-column: 3/4;
+    grid-row: 1/2;
+    text-align: center;
+    padding: 10px;
+    background-color: #fff1e6;
+}
+.child4{
+    grid-column: 4/5;
+    grid-row: 1/2;
+    text-align: center;
+    padding: 10px;
+    background-color: #ffe6fe;
+}
+.child5{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    text-align: center;
+    padding: 10px;
+    background-color: #e0deff;
+}
+img{
+    border-radius: 10px;
+}
